@@ -23,13 +23,23 @@ const currentGame = gamesList.find( each => {
 });
 
 const manuals = currentGame?.frontmatter?.manuals || [];
+const title = currentGame?.frontmatter?.title || "";
 
 ---
+
+<!-- console.log(`Found: ${typeof allGames}`);
+allGames.forEach( game => {
+const name = game.url.split('/').pop()
+console.log(name)} ); -->
+
+<!-- console.log(`Found: ${JSON.stringify(allGames)}`); -->
+<!-- console.log(manuals); -->
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/styles/alpha_style.css">
-    <title>Instruction</title>
+    <title>Rules</title>
 </head>
 
 <MainLayout>
@@ -42,7 +52,7 @@ const manuals = currentGame?.frontmatter?.manuals || [];
                 <div class="carousel-wrapper">
                     <div class="gallery">
                         {
-                        manuals.map( img_url =>  <ManualCard image={img_url}></ManualCard>)
+                        manuals.map( img_url =>  <ManualCard title={title} img={img_url}></ManualCard>)
                         }
                     </div>    
                 </div> 
@@ -55,7 +65,7 @@ const manuals = currentGame?.frontmatter?.manuals || [];
         </section>
 
     </body>
-       <script>
+       <!-- <script>
         const galleryBubbles = document.querySelector(".lil-nav");
         const backButton = document.querySelector("#back_button");
         const readButton = document.getElementById("read-more-btn");
@@ -73,5 +83,5 @@ const manuals = currentGame?.frontmatter?.manuals || [];
             // create elements of bubbles
             // loop through the manuals array
         }
-    </script>
+    </script> -->
 </MainLayout>

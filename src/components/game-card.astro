@@ -10,6 +10,7 @@ interface Props {
     playing_time: number;
     box_size: string;
     manuals: Array<string>
+    // manuals = ['/cock1.png', '/cock2.png']
     // using description placeholder for Location, do i need one for category?
 }
 
@@ -35,6 +36,13 @@ const { href, title, body, img, category, playing_time, min_players, max_players
     </div>
     <div class="game-meta">
         <a href={href} class="game-read-more">Read more</a>
+        <div id="manual-cards" data-manuals={JSON.stringify(manuals)} >
+            <!-- <script>
+		 const manualContainer = document.getElementById("manual-cards");
+		 const manuals = JSON.parse(manualContainer.dataset.manuals);
+
+	</script> -->
+        </div>
         {
             manuals 
             ? <a href={`/rules/${href.split('/').pop()}`} class="game-read-more">Rules</a>
