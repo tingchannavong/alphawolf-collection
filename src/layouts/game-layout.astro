@@ -54,7 +54,8 @@ const game = pathname.split("/")[2];
   <script>
     const backButton = document.querySelector("#back_button");
     const rulesButton = document.querySelector("#rules_button");
-    const game = rulesButton?.dataset?.gameName;
+    const gameData = document.querySelector<HTMLElement>("[data-game-name]"); 
+    const game = gameData?.dataset?.gameName;
 
     backButton?.addEventListener("click", () => {
       // Navigate back in history
