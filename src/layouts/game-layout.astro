@@ -1,5 +1,7 @@
 ---
  import Search from "../components/search-bar.astro";
+ const pathname = Astro.url.pathname;
+ const game = pathname.split('/')[2]
 --- 
 <header>
 <div>
@@ -24,15 +26,24 @@
 </div>
 </header>
 
-<div class="container" style="margin-top: 5px; margin-bottom: 20px;">
+<div class="container" style="margin-top: 5px; margin-bottom: 2px;">
     <button id="back_button" class="back-btn">&larr; Back</button>
+    <button id="rules_button" class="back-btn" data-game-name={game} >Game Rules</button>
+    <!-- <a href=`/rules/${game}`></a> -->
     <script>
         const backButton = document.querySelector("#back_button");
+        const rulesButton = document.querySelector("#rules_button");
+        const game = rulesButton?.dataset.gameName
     
         if (backButton) {
             backButton.addEventListener("click", () => {
                 // Navigate back in history
                 history.back();
+            });
+        }
+        if (rulesButton) {
+            rulesButton.addEventListener("click", () => {
+                window.location.href = `/rules/${game}`
             });
         }
     </script>
