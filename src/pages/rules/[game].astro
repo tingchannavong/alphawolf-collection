@@ -50,7 +50,7 @@ console.log(name)} ); -->
             <div class="carousel-container">
                 <button class="gallery-btn">Left</button>
                 <div class="carousel-wrapper">
-                    <div class="gallery">
+                    <div data-testid="carousel-container" class="gallery">
                         {
                         manuals.map( img_url =>  <ManualCard title={title} img={img_url}></ManualCard>)
                         }
@@ -60,7 +60,7 @@ console.log(name)} ); -->
             </div>
             <div class="lil-nav">
                 <div class="bubble"></div>
-                <div class="bubble active"></div>
+                <!-- <div class="bubble active"></div> -->
             </div>
         </section>
 
