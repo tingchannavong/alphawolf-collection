@@ -45,7 +45,7 @@ console.log(name)} ); -->
 <MainLayout>
     <body>
         <section id="all-games-section" class="container">
-            <button id="back_button" class="back-btn">← Back</button>
+            <button id="back_button" class="back-btn">&larr; Back</button>
             <button id="read-more-btn" data-game={JSON.stringify(currentGame)} class="back-btn">Read More</button>
             <div class="carousel-container">
                 <button class="gallery-btn">Left</button>
@@ -58,8 +58,10 @@ console.log(name)} ); -->
                 </div> 
                  <button>Right</button>
             </div>
-            <div class="lil-nav">
-                <div class="bubble"></div>
+            <div data-testid="lil-nav-container" class="lil-nav">
+                {
+                    manuals.map( _ => <div class="bubble"></div>)
+                }
                 <!-- <div class="bubble active"></div> -->
             </div>
         </section>
