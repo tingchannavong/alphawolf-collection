@@ -80,13 +80,17 @@ console.log(name)} ); -->
     const readButton = document.getElementById("read-more-btn");
     const leftButton = document.getElementById("left-btn");
     const rightButton = document.getElementById("right-btn");
-    const currentGame = JSON.parse(readButton?.dataset.game);
+    const rawGame = readButton?.dataset.game;
+const currentGame =
+  rawGame && rawGame !== "undefined" ? JSON.parse(rawGame) : null;
 
     backButton?.addEventListener("click", () => history.back());
 
-    readButton?.addEventListener("click",
-      () => (window.location.href = `${currentGame.url}`),
-    );
+   readButton?.addEventListener("click", () => {
+  if (currentGame?.url) {
+    window.location.href = currentGame.url;
+  }
+});
 
     rightButton?.addEventListener("click", () => 
     gallery?.scrollBy({ left: gallery.clientWidth, behavior: "smooth"})

@@ -16,6 +16,7 @@ describe("Rules Page", () => {
     const images = within(carouselDiv).getAllByRole('img');
     expect(images[0]).toHaveAttribute('src', "/manual-pics/cock1.png");
     expect(images[1]).toHaveAttribute('src', "/manual-pics/cock2.png");
+    expect(images[2]).toHaveAttribute('src', "/manual-pics/cock3.png");
   });
 
   it("should render interactive dots based on number of manual images", async () => {
@@ -27,6 +28,6 @@ describe("Rules Page", () => {
     document.body.innerHTML = html;
     const lilNavDiv = getByTestId(document.body, 'lil-nav-container') 
     const bubbles = lilNavDiv.querySelectorAll('.bubble');
-    expect(bubbles).toHaveLength(2);
+    expect(bubbles).toHaveLength(3);
   });
 });
