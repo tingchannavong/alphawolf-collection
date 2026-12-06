@@ -19,22 +19,20 @@ describe("Rules Page", () => {
   });
 
   it("should render interactive dots based on number of manual images", async () => {
-  // assert that 2 dots exist when prep 2 cockcraoches
   const container = await AstroContainer.create();
     const html = await container.renderToString(RulesPage, {
       params: { game: "cockroach_poker" },
     });
 
     document.body.innerHTML = html;
-    queryBy
-    const carouselDiv = querByC(document.body, 'carousel-container') 
-    const images = within(carouselDiv).getAllByRole('img');
-    expect(images[0]).toHaveAttribute('src', "/manual-pics/cock1.png");
-    expect(images[1]).toHaveAttribute('src', "/manual-pics/cock2.png");
+    const lilNavDiv = getByTestId(document.body, 'lil-nav-container') 
+    const bubbles = lilNavDiv.querySelectorAll('.bubble');
+    expect(bubbles).toHaveLength(2);
   });
 
-   // it("should change to next picture when swipe", async () => {
+  // it("should change active bubble styling to current rule's picture", async () => {
 
   // });
+
 
 });
