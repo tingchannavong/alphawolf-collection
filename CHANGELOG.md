@@ -1,3 +1,10 @@
+## [1.1.1](https://github.com/tingchannavong/alphawolf-collection/compare/v1.1.0...v1.1.1) (2026-12-06)
+
+
+### Bug Fixes
+
+* update game data retrieval in game-layout.astro and adjust tsconfig.json exclude settings ([7fe995a](https://github.com/tingchannavong/alphawolf-collection/commit/7fe995a2a8e85e86cc037654f178e9e55abb710c))
+
 # [1.1.0](https://github.com/tingchannavong/alphawolf-collection/compare/v1.0.0...v1.1.0) (2026-12-06)
 
 
