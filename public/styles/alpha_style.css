@@ -91,6 +91,7 @@ nav ul li a:hover {
     padding: 10px 20px;
     border-radius: 5px;
     text-decoration: none;
+    width: fit-content;
 }
 .back-btn:hover {
     background-color: #f7b01a;
@@ -595,7 +596,6 @@ select:hover {
     justify-content: center;
     align-items: center;
     gap: 0px;
-    background-color: lightpink;
     margin-top: 10px;
 }
 
@@ -623,15 +623,30 @@ select:hover {
   .lil-nav {
     display: flex;
     width: 300px;
-    background-color: blue; 
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
     margin: 5px auto;
  }
+
+  .bubbles-group {
+    display: flex;
+    gap: 5px;
+ }
+
   .bubble {
     width: 15px;
     height: 15px;
     border-radius: 50%;
     background-color: white; 
-    margin: 0 auto;
+    margin: 0;
+ }
+   .bubble-active {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: darkblue; 
+    margin: 0;
  }
 /* Responsive Designs here */
 @media screen and (max-width: 431px) {
@@ -787,13 +802,6 @@ select:hover {
         height: auto;
         gap: 10px;
     }
-
-    /* .carousel-container {
-    display: flex; 
-    flex-shrink: 0;
-    overflow-x: auto;
-    scroll-snap-type:mandatory;
-    } */
 
 }
 

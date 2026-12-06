@@ -8,6 +8,7 @@ playing_time: 60
 min_players: 2
 max_players: 4
 box_size: "XL"
+manuals: ["/manual-pics/survive1.png", "/manual-pics/survive2.png"]
 ---
 <link rel="stylesheet" href="../../../public/styles/alpha_style.css">
 
