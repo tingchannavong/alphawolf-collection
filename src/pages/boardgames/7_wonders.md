@@ -8,6 +8,7 @@ playing_time: 30
 min_players: 3
 max_players: 7
 box_size: "L"
+manuals: ["/manual-pics/wonder1.png", "/manual-pics/wonder2.png", "/manual-pics/wonder3.png", "/manual-pics/wonder4.png","/manual-pics/wonder5.png"]
 ---
 <link rel="stylesheet" href="../../../public/styles/alpha_style.css">
 

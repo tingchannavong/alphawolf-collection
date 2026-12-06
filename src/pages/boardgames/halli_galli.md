@@ -8,6 +8,7 @@ playing_time: 10
 min_players: 2
 max_players: 6
 box_size: "M"
+manuals: ["/manual-pics/hali1.png", "/manual-pics/hali2.png"]
 ---
 <link rel="stylesheet" href="../../../public/styles/alpha_style.css">
 

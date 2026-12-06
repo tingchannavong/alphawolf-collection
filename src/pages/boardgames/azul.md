@@ -8,6 +8,7 @@ playing_time: 45
 min_players: 2
 max_players: 4
 box_size: "L"
+manuals: ["/manual-pics/azul1.png", "/manual-pics/azul2.png", "/manual-pics/azul3.png", "/manual-pics/azul4.png", "/manual-pics/azul5.png"]
 ---
 <link rel="stylesheet" href="../../../public/styles/alpha_style.css">
 

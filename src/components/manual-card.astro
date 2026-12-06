@@ -1,10 +1,8 @@
 ---
 interface Props {
-	image: string;
+	img: string;
+	title: string;
 }
-const { image } = Astro.props;
+const { img, title } = Astro.props;
 ---
-<img src={image} alt="" class="gallery-img">
- 
-
-   
+<img src={img} alt={title} class="gallery-img"/>   

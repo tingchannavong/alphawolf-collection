@@ -8,6 +8,7 @@ playing_time: 30
 min_players: 2
 max_players: 4
 box_size: "L"
+manuals: ["/manual-pics/splendor1.png", "/manual-pics/splendor2.png", "/manual-pics/splendor3.png"]
 ---
 <link rel="stylesheet" href="../../../public/styles/alpha_style.css">
 
