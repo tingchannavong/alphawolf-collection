@@ -8,6 +8,8 @@ playing_time: 60
 min_players: 1
 max_players: 6
 box_size: "L"
+manuals: ["/manual-pics/tiny1.png", "/manual-pics/tiny2.png", "/manual-pics/tiny3.png"]
+
 ---
 <link rel="stylesheet" href="../../../public/styles/alpha_style.css">
 

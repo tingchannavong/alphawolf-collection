@@ -8,6 +8,7 @@ playing_time: 15
 min_players: 2
 max_players: 3
 box_size: "S"
+manuals: ["/manual-pics/mono1.png", "/manual-pics/mono2.png"]
 ---
 <link rel="stylesheet" href="../../../public/styles/alpha_style.css">
 
