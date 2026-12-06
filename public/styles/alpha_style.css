@@ -641,6 +641,13 @@ select:hover {
     background-color: white; 
     margin: 0;
  }
+   .bubble-active {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: darkblue; 
+    margin: 0;
+ }
 /* Responsive Designs here */
 @media screen and (max-width: 431px) {
 

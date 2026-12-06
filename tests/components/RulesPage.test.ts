@@ -29,10 +29,4 @@ describe("Rules Page", () => {
     const bubbles = lilNavDiv.querySelectorAll('.bubble');
     expect(bubbles).toHaveLength(2);
   });
-
-  // it("should change active bubble styling to current rule's picture", async () => {
-
-  // });
-
-
 });
